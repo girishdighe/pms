@@ -1,4 +1,4 @@
-# pms — plain-text, Claude-native project management
+# pms(Project Management Skill) — plain-text, Claude-native project management
 
 `pms` is a tiny, dependency-free project-management tool that lives in your
 terminal and in your AI coding assistant. Your work — todos, decisions,
